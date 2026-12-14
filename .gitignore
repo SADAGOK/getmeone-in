@@ -1,0 +1,8 @@
+node_modules
+.next
+.env*
+*.sqlite*
+uploads/*
+*.png
+*.log
+.reference/
